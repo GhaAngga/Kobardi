@@ -1,0 +1,391 @@
+/* Untuk device kecil (max-width: 576px) - HP kecil */
+@media (max-width: 578px) {
+  .carousel-item {
+    height: 380px !important;
+  }
+  #fasilitas {
+    margin-top: 100px !important;
+    margin-bottom: 42px !important;
+  }
+  .waves {
+    display: none;
+  }
+  #text-tentangKami {
+    margin-top: -67px !important;
+  }
+  #img-hiro-text {
+    margin-top: -56px !important;
+    margin-bottom: 20px !important;
+  }
+  #img-hiro-text h1,
+  #text-tentangKami h1 {
+    font-size: 2rem !important;
+  }
+  #img-hiro-left {
+    margin-top: 8px !important;
+  }
+  .navbar-nav#link-ul {
+    width: 100% !important;
+  }
+  #bagian-satu img {
+    margin-top: -45px; /* atur sesuai selera */
+  }
+  .card {
+    width: 70%;
+  }
+  section.main-hiro .container:nth-child(3) {
+    height: calc(100vh + 100px);
+  }
+  .container.bagian-tiga h1 {
+    margin-top: 0 !important;
+    margin-bottom: 20px;
+  }
+  .container-child-produk .produk {
+    width: 25%;
+    transform: skewX(0deg);
+    overflow: hidden;
+    padding: 30px;
+  }
+
+  .container-child-produk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    gap: 2px;
+  }
+  /* small */
+  .flex-sm-column-footer {
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    text-align: center;
+    width: 100% !important;
+    gap: 20px !important;
+  }
+  .navlogo {
+    margin: auto !important;
+  }
+  .bagian-logo {
+    width: 100% !important;
+  }
+  .bagian-logo .navbar-logo {
+    margin: auto !important;
+    width: 13% !important;
+  }
+  .bagian-logo .navbar-logo p {
+    display: none;
+  }
+  .bagian-customer-support {
+    width: 100% !important;
+    margin: auto;
+    text-align: center;
+  }
+  .faq,
+  .dukunganPelanggan,
+  .bagian-logo,
+  .bagian-customer-support,
+  .navigasiCs {
+    margin: auto;
+    text-align: center;
+    width: 100% !important;
+  }
+  .navlogo {
+    display: flex;
+    justify-content: center;
+  }
+  .text-center-custom {
+    text-align: center !important;
+    margin: auto;
+  }
+
+  /* .headlineProduk {
+    width: 100% !important;
+  }
+  .cardProduct {
+    width: 46% !important;
+    height: 200px !important;
+  }
+  .cardProduct:hover {
+    height: 250px !important;
+  }
+  .containerCardProduct {
+    justify-content: center;
+  } */
+}
+
+/* Untuk device sedang (min-width: 576px dan max-width: 768px) - HP besar / Tablet kecil */
+@media (min-width: 578px) and (max-width: 768px) {
+  .carousel-item {
+    height: 380px !important;
+  }
+  #fasilitas {
+    margin-top: 100px !important;
+    margin-bottom: 42px !important;
+  }
+  .navbar-nav#link-ul {
+    width: 100% !important;
+  }
+  .waves {
+    display: none;
+  }
+  .faq,
+  .dukunganPelanggan,
+  .bagian-logo,
+  .bagian-customer-support,
+  .navigasiCs {
+    margin: auto;
+    text-align: center;
+    width: 100% !important;
+  }
+  .navlogo {
+    display: flex;
+    justify-content: center;
+  }
+
+  #text-tentangKami {
+    margin-top: -67px !important;
+  }
+  #img-hiro-left {
+    margin-top: -72px !important;
+  }
+  #img-hiro-text {
+    margin-top: -72px !important;
+    margin-bottom: 68px !important;
+  }
+  #img-hiro-text h1 {
+    font-size: 2.1rem !important;
+  }
+}
+/* @media (min-width: 578px) and (max-width: 768px) {
+  .navbar-nav#link-ul {
+    width: 100% !important;
+  }
+  #bagian-satu img {
+    margin-top: -1000px; 
+  }
+  .card {
+    width: 70%;
+  }
+  section.main-hiro .container:nth-child(3) {
+    height: calc(100vh + 100px);
+  }
+  .container.bagian-tiga h1 {
+    margin-top: 0 !important;
+    margin-bottom: 20px;
+  }
+  .flex-sm-column-footer {
+    flex-direction: column;
+    text-align: center;
+    width: 100% !important;
+    gap: 20px !important;
+  }
+
+  .bagian-logo {
+    width: 100% !important;
+  }
+  .bagian-logo .navbar-logo {
+    margin: auto !important;
+    width: 13% !important;
+  }
+  .bagian-logo .navbar-logo p {
+    display: none;
+  }
+  .bagian-customer-support {
+    width: 100% !important;
+    margin: auto;
+    text-align: center;
+  }
+  .text-center-custom {
+    text-align: center !important;
+    margin: auto;
+  }
+  .headlineProduk {
+    width: 100% !important;
+  }
+  .cardProduct {
+    width: 43% !important;
+    height: 190px !important;
+  }
+
+  .containerCardProduct {
+    justify-content: center;
+  }
+  .cardProduct:hover {
+    height: 250px !important;
+  }
+} */
+
+/* Untuk device besar (min-width: 768px dan max-width: 992px) - Tablet / Laptop kecil */
+@media (min-width: 768px) and (max-width: 992px) {
+  #text-fasilitas {
+    margin-bottom: 116px !important;
+  }
+  #img-termCondition {
+    margin-bottom: 110px !important;
+  }
+  #fasilitas {
+    margin-top: 148px !important;
+    margin-bottom: 120px !important;
+  }
+  .waves {
+    display: none;
+  }
+  .faq,
+  .dukunganPelanggan,
+  .bagian-logo,
+  .bagian-customer-support,
+  .navigasiCs {
+    margin: auto;
+    text-align: center;
+    width: 100% !important;
+  }
+  .navlogo {
+    display: flex;
+    justify-content: center;
+  }
+  #text-tentangKami {
+    margin-top: -120px !important;
+  }
+
+  #img-tentangKami {
+    margin-top: -87px !important;
+  }
+
+  #img-hiro-text {
+    margin-top: -87px !important;
+    margin-bottom: 68px !important;
+  }
+  #img-hiro-left {
+    margin-top: -62px !important;
+  }
+  .navbar-nav#link-ul {
+    width: 100% !important;
+  }
+  .overlayClose .left-content {
+    width: 62% !important;
+  }
+  .overlayClose {
+    flex-direction: column !important;
+  }
+  .card {
+    width: 37%;
+    height: 250px;
+  }
+  /* tentang kami  */
+  /* .container-child {
+    flex-direction: row !important;
+    justify-content: center !important;
+  }
+  .container-child img {
+    width: 20% !important;
+  }
+  .infoTentangKami {
+    width: 40% !important;
+  } */
+
+  .headlineProduk {
+    width: 70% !important;
+    text-align: start !important;
+  }
+}
+
+/* Untuk device ekstra besar (min-width: 992px dan max-width: 1200px) - Laptop besar */
+@media (min-width: 992px) and (max-width: 1200px) {
+  #fasilitas {
+    margin-bottom: 100px !important;
+  }
+  .waves {
+    display: none;
+  }
+  .overlayClose {
+    flex-direction: column;
+  }
+  .overlayClose .right-content {
+    display: flex !important;
+    justify-content: center;
+  }
+  .overlayClose .left-content {
+    width: 40% !important;
+    text-align: start !important;
+  }
+  .card {
+    width: 40%;
+    height: 250px;
+  }
+  /* tentang kami  */
+  /* .container-child {
+    flex-direction: row !important;
+    justify-content: center !important;
+  }
+  .container-child img {
+    width: 20% !important;
+  }
+  .infoTentangKami {
+    width: 50% !important;
+  } */
+  .headlineProduk {
+    width: 100% !important;
+    text-align: start !important;
+  }
+  .cardProduct {
+    width: 24.5% !important;
+    height: 190px !important;
+  }
+  .cardProduct:hover {
+    height: 250px !important;
+  }
+  .containerCardProduct {
+    justify-content: start !important;
+  }
+  #link-ul {
+    width: 55% !important;
+  }
+}
+
+/* Untuk layar super besar (min-width: 1200px) - Monitor besar */
+@media (min-width: 1200px) {
+  .overlayClose.layanan {
+    display: inline-block;
+  }
+  .overlayClose {
+    flex-direction: column;
+  }
+  .overlayClose .right-content {
+    display: flex !important;
+    justify-content: center;
+  }
+  .overlayClose .left-content {
+    width: 40% !important;
+    text-align: start !important;
+  }
+  /* tentang kami  */
+  .infoTentangKami img {
+    width: 20%;
+    margin-top: -20px !important;
+  }
+  .container-child-layanan {
+    /* flex-wrap: nowrap !important; */
+    margin: auto;
+    width: 80% !important;
+  }
+  .card {
+    width: 40%;
+    height: 250px;
+  }
+  /* d-flex justify-content-center align-items-center mx-auto flex-wrap gap-1 position-relative" style=" width: 100%;" */
+  .headlineProduk {
+    width: 40% !important;
+    text-align: start !important;
+  }
+
+  .cardProduct:hover {
+    height: 270px;
+  }
+  .containerCardProduct {
+    justify-content: start !important;
+  }
+  #link-ul {
+    width: 55% !important;
+  }
+}
